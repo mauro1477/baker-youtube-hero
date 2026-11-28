@@ -1,0 +1,69 @@
+.byh-hero {
+	position: relative;
+	isolation: isolate;
+	display: grid;
+	place-items: center;
+	min-height: 100vh;
+	min-height: 100svh;
+	box-sizing: border-box;
+	overflow: hidden;
+	padding: 5rem 1.25rem;
+	background: #20242a;
+	color: #fff;
+	text-align: center;
+}
+
+.byh-hero .byh-media,
+.byh-hero .byh-media::after {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+}
+
+.byh-hero .byh-media {
+	container-type: size;
+	z-index: -1;
+	overflow: hidden;
+}
+
+.byh-hero .byh-media::after {
+	content: "";
+	background: rgb(0 0 0 / 55%);
+}
+
+.byh-hero .byh-poster {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.byh-hero .byh-media iframe {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: max(100vw, 177.78vh);
+	height: max(100vh, 56.25vw);
+	width: max(100cqw, 177.78cqh);
+	height: max(100cqh, 56.25cqw);
+	max-width: none;
+	max-height: none;
+	border: 0;
+	transform: translate(-50%, -50%);
+	opacity: 0;
+}
+
+.byh-hero .byh-media iframe.byh-playing {
+	opacity: 1;
+}
+
+.byh-hero > .m-auto {
+	width: min(100%, 70rem);
+	overflow-wrap: anywhere;
+}
+
+.byh-hero .hero-subheading,
+.byh-hero .h1-md {
+	color: inherit;
+}
