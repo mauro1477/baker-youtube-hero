@@ -75,7 +75,10 @@ function byh_render( $attributes ) {
 			'autoplay' => 1,
 			'mute' => 1,
 			'rel' => 0,
+			// Keep the decorative background free of playback controls and keyboard shortcuts.
 			'controls' => 0,
+			'disablekb' => 1,
+			'fs' => 0,
 			'loop' => 1,
 			'playlist' => $video_id,
 			'playsinline' => 1,
